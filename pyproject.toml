@@ -1,3 +1,21 @@
+[project]
+name = "receivables-ai"
+version = "0.1.0"
+requires-python = ">=3.12"
+# Vercel installs from this file when it exists and ignores requirements.txt,
+# so the runtime dependencies must be listed here too.
+dependencies = [
+    "razorpay",
+    "python-dotenv",
+    "twilio",
+    "openai",
+    "google-genai",
+    "apscheduler",
+    "flask",
+    "resend",
+    "fpdf2",
+]
+
 [tool.vercel]
 # The repo exposes a Flask `app` in both ui.py (the dashboard) and inbound.py
 # (the Twilio webhook). Deploy the dashboard.
